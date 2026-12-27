@@ -1,0 +1,21 @@
+# United Kingdom Homelessness, MCA 2005 / MHA 2025 & UK GDPR Autonomy Kit (CC0-1.0)
+> Zero-PII CC0 toolkit covering Equality Act 2010, Housing Act 1996 Part VII (Nzolameso), MCA 2005 ADRT & Mental Health Act 2025 (c. 33) ACDs / Nominated Person / IMHA, UK GDPR £0 SAR, DCB0129/0160 AI scribes, SEND & PIDA 1998.
+
+## Quick Links
+- [Live Offline Web App](https://xrw3331.github.io/uk-shelter-and-mha-autonomy-kit/)
+- [Public Google Doc Guide](https://docs.google.com/document/d/1nRq7VZrTiojefQ_-tthYKyzOxej7Pn7IN4wpKBJNReE/edit)
+- [Full Free-AI Paste Pack](packs/uk-shelter-and-mha-autonomy-kit-full.md)
+- [Structured Rulebook YAML](rules/uk-shelter-and-mha-autonomy-kit.yaml)
+- [JSON Database](database/uk-shelter-and-mha-autonomy-kit-db.json)
+
+## Templates
+- [1. Single-Room & Anti-Bullying RA](templates/01-single-room-and-anti-bullying-ra.md)
+- [2. Menu/Service Parity & T-60m](templates/02-menu-service-parity-and-t60m-hold.md)
+- [3. PAD & AI-Scribe Audit](templates/03-pad-and-ai-scribe-audit-demand.md)
+- [4. School Anti-Baiting & SDMA](templates/04-school-anti-baiting-and-sdma.md)
+- [5. Staff Liability & Fraud OPSEC](templates/05-staff-liability-and-whistleblower-opsec.md)
+- [6. Zero-Battery Wallet Card](templates/06-printable-zero-battery-wallet-card.md)
+
+## Companion Hubs
+- [Universal Institutional Autonomy Shield v2.2](https://xrw3331.github.io/institutional-autonomy-shield/)
+- [NYC Shelter Rights Kit v4.2](https://xrw3331.github.io/nyc-shelter-rights-kit/)

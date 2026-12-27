@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "kit_name": "uk-shelter-and-mha-autonomy-kit",
+  "jurisdiction_code": "UK",
+  "jurisdiction_name": "United Kingdom",
+  "last_verified": "2026-12-27",
+  "license": "CC0-1.0",
+  "audio_consent_rule": "DISCRETIONARY/POLICY-RESTRICTED — prefer written emails, portal messages, and statutory £0 UK GDPR SARs.",
+  "advocacy_contact": "Shelter England: 0808 800 4444 | ICO: 0303 123 1113 | LGSCO: lgo.org.uk | NSUN: nsun.org.uk",
+  "housing_statutes": [
+    "Housing Act 1996 Part VII — s. 188 interim accommodation, s. 202 suitability review (21-day deadline!), s. 204 County Court appeal",
+    "Nzolameso v Westminster City Council [2015] UKSC 22 — councils must record lawful suitability/out-of-area placement reasoning",
+    "Equality Act 2010 ss. 20, 21, 29 & s. 149 (PSED) — mandatory reasonable adjustments (self-contained / single-room accommodation & written-only comms)",
+    "Temporary accommodation food/habitability standards & Environmental Protection Act 1990 / Housing Health & Safety Rating System (HHSRS)"
+  ],
+  "psych_and_ai_statutes": [
+    "Mental Capacity Act 2005 ss. 24–26 — legally binding Advance Decision to Refuse Treatment (ADRT) in non-MHA contexts (witnessed for life-sustaining treatment)",
+    "Mental Health Act 2025 (c. 33, Royal Assent Dec. 18, 2025) — statutory Advance Choice Documents (ACDs), chosen Nominated Person replacing abusive Nearest Relative, IMHA expansion & tightened Autism/LD detention thresholds (check phased commencement!)",
+    "Montgomery v Lanarkshire Health Board [2015] UKSC 11 — informed-consent material-risk duty; CQC Reg. 17 good-governance records",
+    "UK GDPR Art. 15 & Data Protection Act 2018 — £0 1-month SAR for clinical notes, internal access audit logs & NHS Ambient Voice Technology (DCB0129/0160) raw ASR/draft diffs",
+    "Scotland equivalent: Mental Health (Care and Treatment) (Scotland) Act 2003 (Advance Statements & Named Person)"
+  ],
+  "education_and_sdma_statutes": [
+    "SEND Tribunal (Equality Act 2010 Sch. 17 disability-discrimination claims) & Children and Families Act 2014 (EHCP enforcement)",
+    "Preventing unlawful school exclusions triggered by denied sensory/reasonable adjustments"
+  ],
+  "employee_non_indemnification": "Misfeasance in public office, GMC/NMC/SWE fitness-to-practise individual referrals for falsified notes, CQC Reg. 17 inspection notices & NHS Resolution (CNST/LTPS) governance.",
+  "whistleblower_pathway": "Public Interest Disclosure Act 1998 (PIDA 1998) — protected disclosures; escalate NHS/council contractor or meal fraud to NHS Counter Fraud Authority (cfa.nhs.uk), National Audit Office, or Charity Commission (gov.uk/complain-about-charity).",
+  "decision_matrix": [
+    {
+      "scenario": "Unsuitable shared/B&B temporary accommodation or peer bullying",
+      "hook": "Housing Act 1996 ss. 188, 202 + Nzolameso + Equality Act s. 20",
+      "channels": "Written s. 202 suitability review (within 21 DAYS!) + Equality Act RA",
+      "evidence": "Placement letter, peer-incident log, clinician letter"
+    },
+    {
+      "scenario": "Coerced psych treatment / abusive Nearest Relative",
+      "hook": "MCA 2005 ADRT + MHA 2025 (c. 33) ACD / Nominated Person / IMHA",
+      "channels": "Register ADRT + Advance Statement/ACD + request IMHA & advocate",
+      "evidence": "Signed/witnessed ADRT, ACD draft, written refusal"
+    },
+    {
+      "scenario": "NHS Ambient Voice / AI scribe or fabricated note",
+      "hook": "UK GDPR Art. 15 (£0) + NHS DCB0129/0160 + CQC Reg. 17",
+      "channels": "1-month £0 SAR requesting audit logs, raw ASR, diffs & T-60m CCTV",
+      "evidence": "SAR receipt, rectification notice, ICO complaint backup"
+    },
+    {
+      "scenario": "Temporary-housing meal/service divergence",
+      "hook": "Council contract + Environmental Health + Charity Commission / NAO",
+      "channels": "Confidential report to council Internal Audit / NHS CFA / Charity Comm.",
+      "evidence": "Posted meal spec, tray photos, contract reference"
+    },
+    {
+      "scenario": "SEND exclusion or unlawful 1:1 provocation",
+      "hook": "Equality Act 2010 Sch. 17 + Children & Families Act 2014",
+      "channels": "EHCP implementation challenge + SEND Tribunal + T-60m hold",
+      "evidence": "EHCP copy, prior notices, school incident logs"
+    }
+  ],
+  "companion_google_doc": "https://docs.google.com/document/d/1nRq7VZrTiojefQ_-tthYKyzOxej7Pn7IN4wpKBJNReE/edit",
+  "companion_pages_url": "https://xrw3331.github.io/uk-shelter-and-mha-autonomy-kit/"
+}
